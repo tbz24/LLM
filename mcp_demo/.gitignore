@@ -1,0 +1,25 @@
+# --- Python virtual environment ---
+.venv/
+venv/
+ENV/
+env/
+
+# --- Python caches ---
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# --- IDE / OS files ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# --- Demo generated outputs ---
+outbox.log
+runlog.jsonl
+
+# --- Optional: local copies / exports ---
+*.log
+*.tmp
