@@ -1,0 +1,12 @@
+VAK experiment: how to run (Windows)
+
+1) Create/activate venv and install MCP:
+   python -m venv .venv
+   .\.venv\Scripts\activate
+   python -m pip install "mcp[cli]"
+
+2) Run the experiment (creates vak_runlog.jsonl and vak_outbox.log):
+   python vak_runner.py
+
+3) Generate tables (creates tables\*.csv and tables\*.md):
+   python analyze_results.py

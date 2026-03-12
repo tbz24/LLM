@@ -1,0 +1,17 @@
+.venv/
+venv/
+ENV/
+env/
+
+__pycache__/
+*.py[cod]
+
+vak_runlog.jsonl
+vak_outbox.log
+tables/
+*.log
+
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
