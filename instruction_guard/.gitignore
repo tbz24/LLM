@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+results/
+results_*/
+prompts.jsonl
+dev.jsonl
+test.jsonl
+split_report.json
+analyzed.jsonl
+metrics.json
+threshold_sweep.csv
+summary.json
